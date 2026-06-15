@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Purrcast 🐱</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="studio">
+    <!-- Background image with TV frame -->
+    <img src="images/background.png" alt="Studio Background" class="studio-bg">
+
+    <!-- TV rectangle overlay -->
+    <div class="tv-screen off" id="weatherDisplay">
+      <div class="tv-overlay">
+        <p class="prompt">TV is OFF. Enter a city to turn it ON 📺</p>
+      </div>
+    </div>
+
+    <!-- Anchor cat image -->
+    <img src="images/anchor-cat.png" alt="Anchor Cat" class="anchor-cat">
+
+    <!-- Cameraman cat image -->
+    <img src="images/camera-cat.png" alt="Camera Cat" class="camera-cat">
+
+    <!-- Search box (inside TV) -->
+    <div class="search-box">
+      <input type="text" id="cityInput" placeholder="Enter city name" oninput="suggestCities(this.value)">
+      <div id="suggestions"></div>
+      <button onclick="getWeather()">Report</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
